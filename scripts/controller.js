@@ -1,7 +1,12 @@
 function startGame(){
     gameView();
     render();
-    setTimeout(eventPicker, 1);
+    eventPicker();
+}
+
+
+function eventDelayer(){
+    setTimeout(eventPicker(), 5000);
 }
 function eventPicker(){
     randomEvent = eventName[Math.random()* eventName.length |0 ];
@@ -15,15 +20,30 @@ function eventPicker(){
 
 
 function eventHandler(val){
+    const blondDame = document.getElementById("blonde");
+    const kompisVis = document.getElementById("kompis");
+    const upgradeVis = document.getElementById("upgrade");
+    const buttonVis = document.getElementsByClassName("replyButton")[0];
     if (val == "dame"){
-
+        blondDame.removeAttribute("hidden");
+        kompisVis.hidden = true;
+        upgradeVis.hidden = true;
+        buttonVis.hidden = true;
         hasGummi();
     }
     else if(val == "kompis"){
-
+        kompisVis.removeAttribute("hidden");
+        buttonVis.removeAttribute("hidden");
+        blondDame.hidden = true;
+        upgradeVis.hidden = true;
         isCool();
+        
     }
     else if(val == "carUpgrades"){
+        upgradeVis.removeAttribute("hidden");
+        blondDame.hidden = true;
+        kompisVis.hidden = true;   
+        buttonVis.hidden = true; 
         randomSelector();
     }
     else{

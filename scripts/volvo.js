@@ -56,7 +56,7 @@ function upgradeLayers() {
     //     hansVolvo.src = ""
     // } 
     console.log("testslutt");
-    eventPicker();
+    eventDelayer()
 }
 
 //function volvoUpgrades() {

@@ -21,18 +21,19 @@ function isCool() {
 }
 
 function isCoolnessOver66(val) {
-    const showEventInnhold = showEvent;
     console.log(val)
-    console.log(showEventInnhold)
-    if (val == "Fetere enn drittkjerra di!" && showEventInnhold == "Halla, kompis! Fet Volvo!" ){
+    if (val == "Fetere enn drittkjerra di!" && coolness >=80 ){
+        console.log("80")
         removeButton();
-        eventPicker();
-    } else if (val = "Triller nesten like fort som morra di!" && showEventInnhold == "Helt grei bil, kompis. Den triller i hvert fall!"){
+       eventDelayer()
+    } else if (val == "Triller nesten like fort som morra di!" && coolness < 80 && coolness >= 40){
+        console.log("40")
         removeButton();
-        eventPicker();
-       } else if(val = "Mista skammen min i morra di igår kveld!" && showEventInnhold == "Eier du ikke skam? Få den skrotkjerra der av veien!"){
+        eventDelayer()
+       } else if(val == "Mista skammen min i morra di igår kveld!" && coolness < 40){
+        console.log("20")
         removeButton();
-        eventPicker();
+        eventDelayer()
        }
      else {
         showEvent(kompis.voiceLines.wrongGreeting);

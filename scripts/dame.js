@@ -6,26 +6,27 @@ const dame = {
 function hasGummi() {
     if (gummi >= 2 ) {
         console.log(dame.voiceLine[1])
-        setTimeout(removeButton(), 1);
-        setTimeout(eventPicker(), 10);
+        //setTimeout(removeButton(), 1);
+        eventDelayer();
     } else if (gummi >= 1) {
         showEvent(dame.voiceLine[0])
-        setTimeout(removeButton(), 1);
-        setTimeout(eventPicker(), 10);
+        //setTimeout(removeButton(), 1);
+        eventDelayer();
     } else if (gummi < 1 && usedGummi === true){
         noGummi()
         
     } else {
        showEvent(dame.voiceLine[2])
-       setTimeout(removeButton(), 1);
-       setTimeout(eventPicker(), 10);
+       //setTimeout(removeButton(), 1);
+       eventDelayer();
     }
+
 }
 
 function noGummi() {
     const ekstraVL = dame.additionalVL[Math.floor(Math.random() * dame.additionalVL.length)]
     showEvent(ekstraVL)
-    setTimeout(removeButton(), 1);
-    setTimeout(eventPicker(), 10);
-}
+    //setTimeout(removeButton(), 1);
+    eventDelayer();
+} 
 

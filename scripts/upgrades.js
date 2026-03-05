@@ -13,7 +13,7 @@ function getRandomPickUp(selectedPickUp){
     else if (selectedPickUp == "gummi"){
         console.log("Gummi")
         gummi += 1;
-        eventPicker();
+        eventDelayer();
     }
     else {
         console.log("error")

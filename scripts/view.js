@@ -16,9 +16,13 @@ function gameView(){
     <div class="gameView">
     <div id="eventView">
     <div id="car"></div>
-    <div id="event"></div>
+    <div id="event">
     </div>
-    <div class="replyButton"></div>
+    <div  hidden class="replyButton"></div>
+    <img hidden id="kompis" src="./designs/Hans.png">
+    <img hidden id="upgrade" src="./designs/tyggegummi.png">
+    <img hidden id="blonde" src="./designs/DumBlondie.png">
+    </div>
     </div>
 `
 }
@@ -38,17 +42,13 @@ function winGame(){
     
 }
 
-
 function showEvent(index){
     
     const eventDiv = document.getElementById("event");
     const eventText = document.createElement("p");
-    const eventButton = document.createElement("button")
-    eventButton.setAttribute("onclick", "startGame()")
-    //eventButton.innerHTML = `${}`
     eventText.innerHTML = `${index}`;
     eventDiv.appendChild(eventText);
-    return innerHTML;
+
 
 }
 
@@ -61,13 +61,13 @@ function buttonPrint(){
         replyButton.innerHTML = replies;
         buttonDiv.appendChild(replyButton);
     }
-    
     ) }
 
-    function removeButton(){
+function removeButton(){
         const  buttonDiv = document.getElementsByClassName("replyButton")[0];
         const eventDiv = document.getElementById("event");
         buttonDiv.innerHTML = null;
         eventDiv.innerHTML = null;
 
     }
+
