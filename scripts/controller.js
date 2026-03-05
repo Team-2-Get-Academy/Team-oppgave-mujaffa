@@ -9,6 +9,7 @@ function eventDelayer(){
     setTimeout(eventPicker(), 5000);
 }
 function eventPicker(){
+    removeButton();
     randomEvent = eventName[Math.random()* eventName.length |0 ];
     if (coolness >=125){
         winGame();
@@ -24,8 +25,10 @@ function eventHandler(val){
     const kompisVis = document.getElementById("kompis");
     const upgradeVis = document.getElementById("upgrade");
     const buttonVis = document.getElementsByClassName("replyButton")[0];
+    const nextButton = document.getElementsByClassName("nextButton")[0];
     if (val == "dame"){
         blondDame.removeAttribute("hidden");
+        nextButton.removeAttribute("hidden");
         kompisVis.hidden = true;
         upgradeVis.hidden = true;
         buttonVis.hidden = true;
@@ -36,11 +39,12 @@ function eventHandler(val){
         buttonVis.removeAttribute("hidden");
         blondDame.hidden = true;
         upgradeVis.hidden = true;
+        nextButton.hidden = true;
         isCool();
-        
     }
     else if(val == "carUpgrades"){
         upgradeVis.removeAttribute("hidden");
+        nextButton.removeAttribute("hidden");
         blondDame.hidden = true;
         kompisVis.hidden = true;   
         buttonVis.hidden = true; 

@@ -22,6 +22,7 @@ function gameView(){
     <img hidden id="kompis" src="./designs/Hans.png">
     <img hidden id="upgrade" src="./designs/tyggegummi.png">
     <img hidden id="blonde" src="./designs/DumBlondie.png">
+    <button hidden class="nextButton" onclick="eventPicker()">Next</button>
     </div>
     </div>
 `
@@ -30,14 +31,14 @@ function gameView(){
 function winGame(){
     main.innerHTML =  /*HTML*/`
     
-    Du har feteste volvoen i hele Nøtterøy!
+    <h1>Du har feteste volvoen i hele Nøtterøy!<h1>
     <img id="HansVolvo" class="car-layer" src = "./designs/HansVolvo.png">
         <img id="volvo" class="car-layer" src="./designs/OGVolvo.png">
-        <img id="red" class="car-layer">
-        <img id="dekk" class="car-layer">
-        <img id="felger" class="car-layer">
-        <img id="wonderbaum" class="car-layer">
-        <img id="blackWindow" class="car-layer">
+        <img id="red" class="car-layer" src="./designs/RedVolvo.png">
+        <img id="dekk" class="car-layer" src="./designs/DekkVolvo.png">
+        <img id="felger" class="car-layer" src="./designs/FelgerVolvo.png">
+        <img id="wonderbaum" class="car-layer" src="./designs/WonderbaumVolvo.png">
+        <img id="blackWindow" class="car-layer" src="./designs/blackWindowVolvo.png">
     `
     
 }

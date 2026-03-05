@@ -1,6 +1,7 @@
 body, section {
     margin: 0px;
     background-color: aqua;
+    z-index: -4;
 }
 
 #main {
@@ -11,11 +12,13 @@ body, section {
     margin: 0px auto;
     padding: 75px;
     background-color: aqua;
+    z-index: -3;
 }
 
 #eventView {
     background-color: aliceblue;
     padding: 0px 200px;
+    z-index: -2;
 }
 
 .startButton {
@@ -44,6 +47,49 @@ button:hover {
     top: 0;
     left: 0;
     width: 100%;
-    z-index: 0;
+    z-index: 1;
 }
 
+#main #kompis {
+    position: absolute;
+    height: 350px;
+    width: 200px;
+    z-index: 2;
+    top: 40%;
+    left: 50%;
+    animation: move 3s  linear forwards;
+}
+@keyframes move {
+    0% { transform: translateX(50%) translateY(30%);}
+    100% { transform: translateX(100%)  translateY(-100%) scale(70%);}
+}
+
+#upgrade {
+    position: absolute;
+    height: 200px;
+    width: 150px;
+    z-index: 0;
+    top: 40%;
+    left: 30%;
+    animation: moves 3s  linear forwards;
+}
+
+@keyframes moves {
+    0% { transform: translateX(50%) translateY(30%);}
+    100% { transform: translateX(100%)  translateY(-100%) scale(70%);}
+}
+
+#blonde {
+     position: absolute;
+    height: 350px;
+    width: 200px;
+    z-index: 2;
+    top: 20%;
+    left: 18%;
+    animation: run 3s  linear forwards;
+}
+
+@keyframes run {
+    0% { transform: translateX(100%) translateY(-100%);}
+    100% { transform: translateX(80%)  translateY(-50%) ;}
+}
